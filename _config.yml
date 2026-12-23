@@ -1,0 +1,6 @@
+title: Brian Rodriguez
+description: Cybersecurity automation case studies
+lang: en
+markdown: kramdown
+exclude:
+  - README.md
