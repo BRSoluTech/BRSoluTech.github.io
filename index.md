@@ -12,11 +12,11 @@ I have 15 years of experience and lead enterprise security programs covering vul
 
 ## Case studies
 
-### [Automated CISA KEV response workflow]({{ '/case-studies/kev-response-workflow.html' | relative_url }})
+### [Automated CISA KEV response workflow](case-studies/kev-response-workflow.md)
 
 Cuts the first response to a known exploited vulnerability from 15–30 minutes to 2–5 minutes per CVE (my estimate), with a person still approving every notification.
 
-### [Vulnerability data enrichment and daily tag sync]({{ '/case-studies/vulnerability-data-enrichment.html' | relative_url }})
+### [Vulnerability data enrichment and daily tag sync](case-studies/vulnerability-data-enrichment.md)
 
 Keeps risk tags matched to CISA's public data, cutting a daily update from 30–40 minutes to 10–12 minutes (my estimate). A person approves the changes before they are applied.
 
