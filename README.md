@@ -6,6 +6,7 @@ Practical blueprints for security automation, vulnerability management and GRC, 
 
 - [Automated CISA KEV response workflow](case-studies/kev-response-workflow.md)
 - [Vulnerability data enrichment and daily tag sync](case-studies/vulnerability-data-enrichment.md)
+- [Visibility of security findings across thousands of code repositories](case-studies/code-repository-findings.md)
 
 ## About this repository
 

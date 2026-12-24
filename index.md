@@ -20,6 +20,10 @@ Cuts the first response to a known exploited vulnerability from 15–30 minutes 
 
 Keeps risk tags matched to CISA's public data, cutting a daily update from 30–40 minutes to 10–12 minutes (my estimate). A person approves the changes before they are applied.
 
+### [Visibility of security findings across thousands of code repositories](case-studies/code-repository-findings.md)
+
+Turns scattered security results into one report in about 8 hours of mostly unattended run time. Doing the same review by hand isn't practical.
+
 *More case studies are on the way.*
 
 ## How I work
