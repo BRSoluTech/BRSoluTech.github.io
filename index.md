@@ -24,6 +24,10 @@ Keeps risk tags matched to CISA's public data, cutting a daily update from 30–
 
 Turns scattered security results into one report in about 8 hours of mostly unattended run time. Doing the same review by hand isn't practical.
 
+### [GRC automation with browser scripts and notification flows](case-studies/grc-automation.md)
+
+Cuts hands-on time for repeated compliance tasks by 66–90%, depending on the task. The two data-entry results, 66% and 72%, come from timed tests.
+
 *More case studies are on the way.*
 
 ## How I work
