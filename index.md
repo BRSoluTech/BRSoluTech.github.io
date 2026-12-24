@@ -28,6 +28,10 @@ Turns scattered security results into one report in about 8 hours of mostly unat
 
 Cuts hands-on time for repeated compliance tasks by 66–90%, depending on the task. The two data-entry results, 66% and 72%, come from timed tests.
 
+### [AI agent for NIST SP 800-53 evidence guidance](case-studies/nist-evidence-agent.md)
+
+A chat agent that explains what evidence satisfies a security control, using approved content instead of guesses. Cuts lookup time from about 5 minutes to about 2 minutes per control (my estimate).
+
 *More case studies are on the way.*
 
 ## How I work
