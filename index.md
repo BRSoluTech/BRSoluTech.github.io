@@ -32,7 +32,9 @@ Cuts hands-on time for repeated compliance tasks by 66–90%, depending on the t
 
 A chat agent that explains what evidence satisfies a security control, using approved content instead of guesses. Cuts lookup time from about 5 minutes to about 2 minutes per control (my estimate).
 
-*More case studies are on the way.*
+### [Enterprise log pipeline rollout](case-studies/log-pipeline-rollout.md)
+
+Rolls out log collection to a large server fleet in tested, approved phases, with a health check after every batch.
 
 ## How I work
 

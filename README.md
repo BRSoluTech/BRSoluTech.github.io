@@ -9,6 +9,7 @@ Practical blueprints for security automation, vulnerability management and GRC, 
 - [Visibility of security findings across thousands of code repositories](case-studies/code-repository-findings.md)
 - [GRC automation with browser scripts and notification flows](case-studies/grc-automation.md)
 - [AI agent for NIST SP 800-53 evidence guidance](case-studies/nist-evidence-agent.md)
+- [Enterprise log pipeline rollout](case-studies/log-pipeline-rollout.md)
 
 ## About this repository
 
