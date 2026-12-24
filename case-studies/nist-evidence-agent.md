@@ -171,7 +171,7 @@ To measure your own results, time ten lookups each way and have an expert check 
 This agent is a starting point. The longer-term idea is a small set of GRC agents that each do one job well and work from the same approved content. Possible next steps include:
 
 - **Document drafting:** fill in standard authorization documents from a system's own records.
-- **Policy questions:** answer common security questions from approved documents.
+- **Policy questions:** answer common security questions from approved documents. [This one is in development](sharepoint-answer-agent.md).
 - **Record checks:** point out missing or outdated information before an assessment.
 
 The same rules apply to each one: approved sources, clear limits and a person who makes the final decision.

@@ -10,6 +10,7 @@ Practical blueprints for security automation, vulnerability management and GRC, 
 - [GRC automation with browser scripts and notification flows](case-studies/grc-automation.md)
 - [AI agent for NIST SP 800-53 evidence guidance](case-studies/nist-evidence-agent.md)
 - [Enterprise log pipeline rollout](case-studies/log-pipeline-rollout.md)
+- [AI agent for answering questions from SharePoint](case-studies/sharepoint-answer-agent.md) (in development)
 
 ## About this repository
 

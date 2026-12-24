@@ -36,6 +36,10 @@ A chat agent that explains what evidence satisfies a security control, using app
 
 Rolls out log collection to a large server fleet in tested, approved phases, with a health check after every batch.
 
+### [AI agent for answering questions from SharePoint](case-studies/sharepoint-answer-agent.md)
+
+**In development.** A chat agent that will answer other departments' security questions from approved content and point them to the right page or person.
+
 ## How I work
 
 - **Start with the problem.** I map the manual process before choosing a tool.
